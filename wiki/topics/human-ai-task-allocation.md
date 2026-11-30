@@ -1,12 +1,14 @@
 ---
 title: Human-AI task allocation
 status: active
-updated: 2026-09-08
+updated: 2026-11-30
 ---
 
 # Human-AI task allocation
 
 Human-AI task allocation is the design problem of deciding, at the level of a specific task instance or workflow turn, whether the human, the AI system, or some hybrid arrangement should act. It is narrower than broad [[human-ai-collaboration]] and more operational than [[automation-and-substitution]]: the question is not only whether AI can do a class of work, but when the system should route this case to the model, preserve human judgment, or change routing because the human's state, workload, expertise, or accountability conditions have changed.
+
+[[2026-fuegener-roles-ai-collaboration]] distinguishes between-task complementarity, which favors automation, from within-task complementarity, which favors augmentation. Its analytical model and image-classification experiment support a differentiated allocation pattern: AI automates relatively easy tasks, augments people on tasks where human and AI performance are similar, and people work unaided on relatively difficult tasks. The allocation value of automation is therefore not only the AI's performance on the automated task: it can release human capacity for more difficult work, making the reallocation of that capacity part of the performance question.
 
 [[2021-bansal-most-accurate-ai-best-teammate]] gives the topic a foundational allocation model before dynamic routing enters the picture. A human accepts AI advice only when its confidence exceeds a threshold determined by human accuracy, the cost of solving, and the cost of mistakes; optimization should therefore prioritize system performance in the accept region rather than treat aggregate classifier accuracy as the allocation criterion. This is a deliberately narrow advice-and-override model, but it makes the allocation premise explicit: the relevant objective is the utility of a workflow with a human response, not the AI's score in isolation.
 
@@ -33,14 +35,14 @@ The important I-O bridge is that allocation quality depends on a human-state mod
 ## Connections
 - Relates to [[human-ai-task-taxonomy]] because allocation policies need task dimensions such as decision authority, audit requirement, output definition, AI contribution, and human persona before routing decisions can be interpreted.
 - Relates to [[cognitive-load-in-ai-assisted-work]] because workload and fatigue change the value of human involvement across a sequence, not just within a single static task; [[2025-mokashi-cognitive-aware-shift-scheduling]] proposes extending that logic to cognitive and emotional worker-state inputs in manufacturing scheduling.
-- Relates to [[work-redesign]] because dynamic allocation changes where human judgment enters the workflow and which nodes require escalation, rest, verification, or protection.
+- Relates to [[work-redesign]] because dynamic allocation changes where human judgment enters the workflow and which nodes require escalation, rest, verification, or protection; automation can also release human capacity that must be deliberately redeployed to more difficult work [[2026-fuegener-roles-ai-collaboration]].
 - Relates to [[automation-and-substitution]] because task-level routing can substitute for human action at some turns while preserving human involvement at others.
 - Relates to [[automation-complacency]] because allocation systems may reduce human burden appropriately or quietly remove the practice and attention needed for competent oversight.
 - Relates to [[domain-expertise-in-agentic-work]] because expertise changes which parts of the workflow a human can safely keep — planning, constraint-setting, review, escalation, or direct execution.
 
 ## Contradictions & open questions
 - [[2026-zhang-fatigue-aware-learning-defer]] shows performance benefits in simulated benchmark settings, while [[2023-arcot-cognitive-load-optimization-contact-center-agents]] reports live dynamic routing from biometric and voice signals. Neither establishes whether workers accept routing that changes from inferred states, whether cognitive-load inference is valid for consequential allocation, or whether organizations can govern the resulting surveillance and fairness risks.
-- Optimizing allocation for accuracy and coverage can conflict with preserving worker agency, learning, task significance, and accountability. A system that routes around fatigue may improve immediate performance while leaving harder questions about staffing, recovery, and work design untouched.
+- Optimizing allocation for accuracy and coverage can conflict with preserving worker agency, learning, task significance, and accountability. [[2026-fuegener-roles-ai-collaboration]] treats capacity released through automation as a resource for more difficult work, but does not establish whether organizations reinvest it that way rather than raise workloads or reduce staffing. A system that routes around fatigue may improve immediate performance while leaving harder questions about staffing, recovery, and work design untouched.
 - [[2021-bansal-most-accurate-ai-best-teammate]] makes allocation depend on a fixed confidence threshold and modeled human accuracy, effort cost, and mistake cost; [[2026-zhang-fatigue-aware-learning-defer]] instead makes human capacity change over a sequence. Together they show why static AI accuracy is insufficient, but neither establishes which worker, organizational, legitimacy, or learning variables a deployed allocation policy should optimize or who should have authority to set those trade-offs.
 - The wiki needs field evidence on allocation policies that use real human-state signals — fatigue, skill, confidence, workload, motivation, or accountability — rather than assuming those states can be cleanly simulated or inferred; [[2025-mokashi-cognitive-aware-shift-scheduling]] supplies a conceptual scheduling framework, not that validation.
 
