@@ -1,7 +1,7 @@
 ---
 title: Automation complacency
 status: active
-updated: 2026-08-31
+updated: 2026-11-30
 ---
 
 # Automation complacency
@@ -28,6 +28,8 @@ Automation complacency is the failure mode where better machine advice reduces h
 
 [[2026-lepine-precision-proactivity]] complicates the complacency frame by showing the opposite burden can also matter. In AI-assisted financial valuation, AI-generated content use was associated with better quality, but extraneous cognitive load from task switching and information sprawl was strongly harmful. Some AI failures reduce human effort too much; others consume attention in repair work and leave too little capacity for judgment.
 
+[[2025-romeo-exploring-automation-bias]] provides a systematic-review boundary on these mechanisms. Across 35 quantitative studies, greater verification intensity was associated with better decision accuracy, but responsibility cues alone did not reliably increase checking. Explanations, transparency cues, and trust-calibration feedback also did not consistently help users recognize incorrect recommendations; when explanations are overly technical, cognitively demanding, or simplistic, they can become heuristics for trust rather than supports for scrutiny. Domain expertise and AI literacy can support more appropriate reliance, yet high cognitive load can still produce automation bias among experienced users. Oversight is therefore an enacted, capacity-contingent behavior, not a property guaranteed by nominal responsibility or an explainability feature.
+
 [[2026-shaw-thinking-fast-slow-artificial]] gives complacency a sharper behavioral micro-mechanism: [[cognitive-surrender]], where the user adopts a System 3 answer with minimal scrutiny. In Study 1, participants followed faulty AI advice on 79.8% of chat-engaged trials and were more confident with AI access despite substantial AI error. The source matters here because it distinguishes reduced vigilance from direct answer adoption; the human contribution is not merely lighter, it can be displaced.
 
 [[2026-zhu-cognitive-offloading-modes]] adds an adjacent, nonexperimental account of how complacency may become a more durable work pattern. Dependent offloading—allowing AI to generate a complete answer—was associated with cognitive-agency transfer and lower intrinsic motivation over three survey waves, whereas autonomous offloading used AI as a scaffold while retaining ownership. Both modes were associated with the same perceived immediate benefit, sharpening the calibration problem: subjective efficiency is not evidence that the human contribution has been preserved.
@@ -39,7 +41,7 @@ Automation complacency is the failure mode where better machine advice reduces h
 - Relates to [[work-redesign]] because interface design, feedback, task sequencing, and escalation rules can either preserve or erode human oversight.
 - Relates to [[ai-induced-skill-erosion]] because repeated complacency can become capability loss when workers no longer practice the judgment they are expected to retain.
 - Relates to [[ai-supported-knowledge-synthesis]] because synthesis tools are especially prone to making partial or contextual evidence look clean, ranked, and complete.
-- Relates to [[cognitive-load-in-ai-assisted-work]] because overload and complacency are distinct ways AI can weaken human contribution to system performance.
+- Relates to [[cognitive-load-in-ai-assisted-work]] because overload can erode appropriate reliance even among expert users, while overload and complacency are distinct ways AI can weaken human contribution to system performance.
 - Relates to [[cognitive-surrender]] because surrender is a specific acceptance-and-adoption pattern inside the broader complacency family.
 
 ## Contradictions & open questions
@@ -51,3 +53,4 @@ Automation complacency is the failure mode where better machine advice reduces h
 - [[2025-yun-generative-ai-knowledge-work]] suggests design countermeasures — citations, audit trails, comparative outputs, and access to raw data — but it does not test which of these actually prevents complacency in live organizational decisions.
 - [[2026-lepine-precision-proactivity]] suggests that proactivity should be load-sensitive rather than maximal. The unresolved question is how systems detect when help should become repair, simplification, or silence.
 - [[2026-shaw-thinking-fast-slow-artificial]] shows that incentives and immediate feedback improve faulty-advice override behavior, but they do not eliminate surrender; the unresolved design question is how much friction, feedback, or independent evidence is needed before oversight becomes real rather than nominal.
+- [[2026-shaw-thinking-fast-slow-artificial]] finds that incentives and immediate feedback improved faulty-advice overrides in one setting, whereas [[2025-romeo-exploring-automation-bias]] finds that explanations, transparency cues, and trust-calibration feedback did not reliably improve recognition of incorrect recommendations across reviewed studies. The difference may depend on intervention design, task, expertise, or cognitive load; the review does not establish a generally effective countermeasure.
