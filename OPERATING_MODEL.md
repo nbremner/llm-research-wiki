@@ -2,6 +2,7 @@
 
 Status: canonical **architecture** for the research wiki. Read this to change the system.
 Last updated: 2026-09-08.
+Website-publishing architecture added: 2026-12-09 (rollout requires attended verification).
 
 This is the architecture doc — the substrate, roles, the operating loop, deployment, and cron
 design. The **live contract** agents read at action time is `wiki/schema.md` (conventions, templates,
@@ -112,6 +113,17 @@ the user D-Bus environment Hermes ≥ 0.21 needs for restart-safe scopes, and `c
 fails a stuck model request after 10 minutes. Scheduled runs that read papers dispatch one subagent
 per source or topic page so the parent's context stays small.
 
+### Website publication
+
+`publish_site.py` is a deterministic server-driven publisher, scheduled by the hourly persistent
+`research-wiki-publish.timer` template. It compares canonical remote `main` and frontend remote
+`main` with a strict public receipt, dispatches the frontend's existing Pages workflow with a pinned
+source SHA and durable request UUID, and verifies the exact correlated successful run and deployed
+receipt. Private atomic state and a nonblocking lock permit restart-safe resume; ambiguous dispatches
+are never blindly retried. It does not write wiki content, approve synthesis, introduce an LLM cron,
+or restart the gateway. Deployment contract, systemd templates, failure alerts, and attended recovery
+are documented in `docs/website-publishing.md`; templates alone do not imply live installation.
+
 ## Cron schedule (start small)
 
 Conservative scheduled jobs; every loop volume-capped, deduped, and logged (Hermes auto-alerts
@@ -120,6 +132,7 @@ failures to Discord #logs).
 | Job | Cadence | Writes | Cap |
 |---|---|---|---|
 | Research scan (deterministic harness, systemd timer) | Daily | Drive `_triage` only | ≤12 surfaced/run; concept vocabulary derived from `wiki/topics/`; venue tier on surfaced journal articles |
+| Website publisher (deterministic harness, systemd timer template) | Hourly, persistent + ≤5 min randomized delay | Frontend workflow dispatch + private state only | One pending UUID; verify exact run + public receipt; bounded oneshot; rollout requires attended verification |
 | Scan triage (`research-scan-triage`, hermes cron) | Daily | `_triage/pending` → disposition folders + digest | ≤10 wiki auto-moves/run; ambiguous stays pending and is re-judged inside a 7-day carryover window across manifests (digest warns before anything strands) → owner |
 | Semantic lint (`research-wiki-graph-lint`, hermes cron) | Monthly | report only (contradiction pairs + evidence-stale + structural findings + **claim-fidelity audit**, one digest) | ≤40 pairs/run, 10 of them a rotating cold tail (raised from 15 on 2026-09-08; coverage warning when the gate drops ≥ the cap); ~10 claims sampled by `claim_audit.py`, graded in per-claim subagents, owner spot-checks ≥2; audits stored in Drive `_triage/ledger` |
 | Graph-lint report (structural, ad hoc — e.g. after an ingest) | As needed | report only | n/a |

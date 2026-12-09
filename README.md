@@ -30,6 +30,12 @@ original sources before citing them.
 
 <sub>Diagram source lives in `docs/assets/`; interactive HTML versions in `docs/`.</sub>
 
+Website publication is checked by a deterministic hourly server timer, not an LLM cron. The
+publisher compares both remote repository versions with a public deployment receipt and dispatches
+the frontend workflow only when needed. See [website publishing](docs/website-publishing.md) for
+the receipt contract, safe resume, systemd templates, and attended rollout instructions. Content
+governance and owner approval are unchanged.
+
 ## The repo
 
 This repo is the **single source of truth**: it holds both the wiki content (`wiki/`: topics,
@@ -79,6 +85,7 @@ scripts/
     drain_queue.py             # daily drain order: owner-dropped files first
     drive_review_sync.py       # keeps Drive artifact folders in step with record review status
     synthesis_pr.py            # weekly batch: one-open-batch rule, PR open/close/prune (GitHub API; prune also drops stale local synthesis/* branches)
+    publish_site.py            # server-driven website publication: remote refs, receipt, correlated dispatch + resume
     claim_audit.py             # monthly claim-fidelity audit: sample + record
     acquisition_queue.py       # wiki-judged-but-unacquired ledger (Drive _triage/needs-acquisition.md)
 

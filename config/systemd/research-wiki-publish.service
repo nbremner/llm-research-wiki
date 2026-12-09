@@ -1,0 +1,24 @@
+[Unit]
+Description=Publish the research wiki website from canonical remote main
+Wants=network-online.target
+After=network-online.target
+OnFailure=research-wiki-publish-fail.service
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/root/work/llm-research-wiki
+Environment=HOME=/root
+Environment=GIT_TERMINAL_PROMPT=0
+Environment=GCM_INTERACTIVE=never
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/local/lib/hermes-agent/.venv/bin/python /root/research-wiki-tools/publish_site.py
+StateDirectory=research-wiki-publisher
+StateDirectoryMode=0700
+UMask=0077
+TimeoutStartSec=30min
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/research-wiki-publisher

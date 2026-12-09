@@ -1,0 +1,9 @@
+[Unit]
+Description=Alert Discord logs when research wiki publication fails
+
+[Service]
+Type=oneshot
+User=root
+Environment=HOME=/root
+ExecStart=/usr/local/bin/hermes send --to discord:#logs '⚠️ research-wiki-publish.service failed — inspect journalctl -u research-wiki-publish.service and publisher state; do not blindly redispatch pending requests.'
+TimeoutStartSec=60

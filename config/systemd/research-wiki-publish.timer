@@ -1,0 +1,11 @@
+[Unit]
+Description=Hourly research wiki website publication check
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=5min
+Unit=research-wiki-publish.service
+
+[Install]
+WantedBy=timers.target
