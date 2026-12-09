@@ -1,7 +1,7 @@
 ---
 title: AI-mediated teamwork
 status: active
-updated: 2026-09-08
+updated: 2026-11-30
 ---
 
 # AI-mediated teamwork
@@ -14,10 +14,15 @@ The source also separates teamwork's expertise-integration function from its hea
 
 The published analysis further localizes that contribution inside innovation work. [[2026-dellacqua-cybernetic-teammate]] finds that AI mainly improves the quality of ideas generated rather than selection accuracy, so the useful redesign is not “replace the team with a solo worker and AI.” It is to distinguish generative breadth and quality, where AI may supply part of a team’s contribution, from evaluative selection, where human judgment remains a separate work function.
 
-
 [[2025-dellacqua-super-mario-ai]] gives the counterweight: AI can weaken teamwork when it enters an interdependent coordination routine as a replacement coworker rather than as an ideation aid. In a laboratory experiment where four-person firms played a team-based game, high-performing automated agents individually outperformed humans but reduced firm performance, increased coordination failures, and lowered trust and effort among directly affected human teammates. This makes team performance a system property, not a sum of member capability.
 
 The result sharpens the topic boundary. AI-mediated teamwork is not only whether AI can supply expertise or perspective; it is whether the team can preserve coordination routines, mutual predictability, motivation, and trust when one human role is replaced by an automated actor. The skill heterogeneity matters: low- and medium-skilled remaining teams struggled to integrate AI, while high-skilled teams did not show the same decline, suggesting that human team capability conditions whether automation becomes a complement or a disruption.
+
+[[2026-gonzalez-human-ai-teaming-complementarity]] supplies a complementarity framework for this system view: hybrid-team performance can exceed either human or AI performance alone, but only when goals and constraints are explicit, roles are partitioned around relative strengths, attention and interrogation are orchestrated, knowledge is shared, and the configuration is trained and evaluated over time. It therefore treats a human–AI team as a designed sociotechnical arrangement rather than a collection of individually capable members, while preserving human responsibility where ethical discretion, contextual sensitivity, and accountability matter.
+
+[[2026-nols-old-theories-new-teams]] further argues that adaptation in human-autonomy teams depends on emergent conditions of predictability, observability, plannability, and directability. Where all-human teams may generate some of these conditions through shared cognition and interaction, human-autonomy teams may require explicit technical, organizational, and interactional support; team composition, task demands, and environmental change must therefore be considered together rather than treating agent capability as a sufficient explanation of team performance.
+
+[[2026-chen-ai-agents-reshape-consensus-formation]] adds a group-composition mechanism to the coordination question. In 24-person, repeated communication-game groups, 12.5% agents increased consensus strength relative to the all-human baseline, 33.3% and 50% agents reduced it, and 75% agents restored it. The restored high-agent consensus, however, reflected humans adapting toward agent conventions: agents supplied all measured conceptual contribution at 75%, and the resulting conventions were more abstract, less information-dense, and less grounded in real-world analogies. Aggregate agreement is therefore not enough to establish that human–AI teamwork has integrated perspectives or preserved human influence.
 
 [[2026-buechsenschuss-genai-organizational-networks]] extends the teamwork question outward from bounded teams to the organizational network. In its field experiment, a grounded GenAI assistant increased collaboration and knowledge-sharing centrality across employees, suggesting that AI can change not only whether a team is needed for a task but also who becomes connected to whom as work and knowledge move through the firm.
 
@@ -42,5 +47,6 @@ The mechanism evidence is suggestive rather than causal. In joint models, repeat
 - [[2026-shi-when-bots-join-the-team]] instead associates the adoption of rule-based bots with fewer conflict cascades and more repeated human engagement in open-source projects, contrasting with the performance and trust disruption observed when an autonomous agent replaces a human teammate in [[2025-dellacqua-super-mario-ai]]. Whether this reflects bot role, task interdependence, team skill, or the difference between archival associations and experimental replacement remains open.
 - [[2026-buechsenschuss-genai-organizational-networks]] points in the opposite direction from simple team substitution: grounded GenAI increased human-human network ties rather than reducing them, though the evidence is self-reported and short-run.
 - The same source finds little evidence that teams with AI outperformed individuals with AI on solution quality, which raises a sharp redesign question: when does AI make teams more valuable, and when does it make team formation redundant for the immediate task?
+- [[2026-chen-ai-agents-reshape-consensus-formation]] finds that consensus can recover at a 75% agent share but become agent-led and less concrete, complicating any treatment of agreement as evidence that human and AI perspectives have been integrated. The controlled abstract-task setting also leaves open whether its composition thresholds generalize to workplace teams with role hierarchies, durable relationships, and consequential decisions.
 - The positive emotion finding should not be overread as relatedness. Enthusiasm after AI use may come from novelty, perceived fluency, reduced effort, or task success rather than genuine social connection or sustained team climate.
 - [[2025-klonek-ai-work-stress]] treats team processes as text-coded features of public social-media posts, so it should not be read as evidence that durable human–AI teams reduce stress in organizations; it is better evidence that team-process constructs belong in the nomological network for AI work stress.

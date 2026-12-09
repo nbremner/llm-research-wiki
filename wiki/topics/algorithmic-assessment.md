@@ -1,7 +1,7 @@
 ---
 title: Algorithmic assessment
 status: active
-updated: 2026-09-08
+updated: 2026-11-30
 ---
 
 # Algorithmic assessment
@@ -20,16 +20,22 @@ The topic sits at the intersection of [[construct-validity]], [[evidence-based-m
 
 [[2025-landers-ethical-use-ai-iop]] adds the professional-ethics frame around AI selection. AI-scored or AI-delivered interviews are not only technical prediction problems: they require disclosure, evidence about how new data formats are collected and interpreted, attention to avatar or delivery-system effects, consistency across applicants, and scrutiny of foundational models and customization processes. This links algorithmic assessment to [[responsible-ai-deployment]] because selection AI can satisfy an efficiency demand while still failing disclosure, job-relatedness, fairness, accountability, applicant-experience, or domain-specific validation standards.
 
+The selection-science review treats AI-enabled selection as a modular measurement system: transparent descriptions of design and scoring choices are necessary to evaluate quality and accumulate evidence across studies, and scalability does not displace the need to assess reliability, validity, fairness, candidate experience, and the consequences of design choices [[2026-sackett-hiring-people-organizations]].
+
+[[2026-dunlop-from-forbid-to-reimagine]] identifies a newer construct-validity boundary: when candidate GenAI can substitute for candidate effort, scores may reflect access to, willingness to use, and ability to use GenAI alongside the intended human attributes. Its FAIR framework distinguishes Forbid, Advise, and Insulate responses from Reimagine, which redesigns assessment around the human–AI collaboration the organization actually intends to evaluate [[2026-dunlop-from-forbid-to-reimagine]].
+
+Together, these sources frame AI-enabled selection as a design-and-validation problem rather than a choice between blanket permission and prohibition: organizations need to specify the construct, make modular design and scoring choices transparent, evaluate validity, fairness, and candidate experience, and decide in advance whether GenAI is prohibited, accommodated, insulated against, or part of the job-relevant capability being measured [[2026-sackett-hiring-people-organizations]] [[2026-dunlop-from-forbid-to-reimagine]].
+
 Two narrative recruitment-fairness articles converge that governance limits must extend beyond the final decision rule: historical data, labels, feature choices, model design, and evaluation can each preserve inequity, and the proposed safeguards include representative data, audits, explainability, regulatory attention, and meaningful human oversight [[2025-agbasiere-algorithmic-fairness-recruitment]] [[2025-ahuchogu-ai-bias-recruitment]]. Their convergence identifies a governance agenda, not validation evidence: neither article reports a controlled validation of a hiring model or a mitigation intervention [[2025-agbasiere-algorithmic-fairness-recruitment]] [[2025-ahuchogu-ai-bias-recruitment]].
 
 ## Connections
-- Relates to [[construct-validity]] because algorithmic assessment only matters if the inferred construct is coherent, job-relevant, and defensible in a nomological network.
+- Relates to [[construct-validity]] because algorithmic assessment only matters if the inferred construct is coherent, job-relevant, and defensible in a nomological network; candidate GenAI use can otherwise shift scores toward access to and ability to use AI rather than the intended human attribute [[2026-dunlop-from-forbid-to-reimagine]].
 - Relates to [[evidence-based-management]] because prediction, validity, adverse impact, compliance, and utility are different evidence claims and should not be collapsed into “the tool works.”
 - Relates to [[automation-and-substitution]] because AEDTs can support, substantially assist, or replace discretionary judgment, including at the screening stage before any final employment decision.
 - Relates lightly to [[human-ai-collaboration]] when algorithmic outputs are used as decision support; the NYC AEDT language is a reminder that some “support” tools cross into substantial assistance or replacement.
 - Relates to [[automation-complacency]] because assessment systems can preserve formal human discretion while still making workers inattentive followers of model advice.
 - Relates to [[job-analysis]] because algorithmic assessment inherits its target definition from upstream work analysis; bad job analysis can make later model validation look cleaner than it is.
-- Relates to [[responsible-ai-deployment]] because selection AI turns deployment ethics into concrete questions about disclosure, validation, fairness, applicant experience, appealability, and accountability; the two narrative recruitment-fairness articles additionally frame audits, explainability, and human oversight as governance safeguards rather than substitutes for validation [[2025-agbasiere-algorithmic-fairness-recruitment]] [[2025-ahuchogu-ai-bias-recruitment]].
+- Relates to [[responsible-ai-deployment]] because selection AI turns deployment ethics into concrete questions about disclosure, transparent modular design and scoring, validation, fairness, applicant experience, appealability, and accountability; the two narrative recruitment-fairness articles additionally frame audits, explainability, and human oversight as governance safeguards rather than substitutes for validation [[2026-sackett-hiring-people-organizations]] [[2025-agbasiere-algorithmic-fairness-recruitment]] [[2025-ahuchogu-ai-bias-recruitment]].
 - Relates to [[inclusive-hr-systems]] because recruitment fairness must address potential exclusion in historical data, labels, features, model design, evaluation, and human use of the system rather than treating the model as the only source of risk [[2025-agbasiere-algorithmic-fairness-recruitment]] [[2025-ahuchogu-ai-bias-recruitment]].
 
 ## Contradictions & open questions
@@ -41,3 +47,5 @@ Two narrative recruitment-fairness articles converge that governance limits must
 - [[2025-matic-balancing-accuracy-acceptance-algorithmic-hiring]] finds that a structured way of retaining human input can improve prediction and participant acceptance, but its simulated selection task does not show whether the same arrangement changes recruiter behavior, applicant experience, fairness, or legal defensibility in live hiring.
 - Bias audits often focus on output disparities, but [[2022-strah-diversity-issues-job-analysis]] suggests another layer: whether the criterion and job requirements being predicted already excluded some groups' real work contributions.
 - [[2025-agbasiere-algorithmic-fairness-recruitment]] and [[2025-ahuchogu-ai-bias-recruitment]] converge on audits, explainability, representative data, and human oversight, but neither tests whether those safeguards reduce disparate impact, establish job-relatedness, or improve selection utility in a live hiring system.
+- [[2026-dunlop-from-forbid-to-reimagine]] treats some candidate GenAI use as construct contamination and Reimagine as a way to assess intended human–AI collaboration. The unresolved question is what validation evidence establishes that a role's intended collaboration, rather than unequal access to or facility with GenAI, is the construct the assessment has captured.
+- [[2026-sackett-hiring-people-organizations]] makes transparent modular design, fairness, and candidate experience part of the evaluation agenda, while [[2026-dunlop-from-forbid-to-reimagine]] warns that agentic AI and AI-enabled wearables may erode conventional defensive countermeasures. It remains open which assessment designs can preserve those quality conditions as candidate assistance becomes harder to observe or insulate against.

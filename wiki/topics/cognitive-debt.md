@@ -1,7 +1,7 @@
 ---
 title: Cognitive debt
 status: active
-updated: 2026-08-11
+updated: 2026-11-30
 ---
 
 # Cognitive debt
@@ -18,6 +18,10 @@ Cognitive debt is the delayed cost to attention, learning, transfer, ownership, 
 
 [[2026-zhu-cognitive-offloading-modes]] supplies a useful empirical distinction inside the hypothesized debt pathway: dependent offloading delegates core thinking and was associated over three survey waves with more cognitive-agency transfer and less intrinsic motivation, while autonomous offloading treated AI output as a scaffold and was associated with higher motivation. Both modes had comparable perceived immediate benefits, so a worker's sense that AI is saving effort does not reveal whether the mode of engagement is associated with preserved cognitive ownership. This is correlational evidence about perceived outcomes, not evidence that either mode causes cumulative debt or durable capability loss.
 
+[[2026-sole-cognitive-virus]] adds a theoretical population-level account in which social transmission and reinforcement of substitutive LLM use can move users from weak or autonomous coupling into a persistently dependent regime. Its bistability and hysteresis prediction reframes cognitive debt as possible collective lock-in: as unaided practice and active verification recede, routes back to autonomous cognition narrow, so the cumulative liability may become harder to reverse than to avoid.
+
+The model separates prevention from recovery. Preserving unaided practice and verification can prevent a shift toward persistent offloading without requiring low overall AI use, whereas recovery after a tipping point requires stronger change than prevention. These are implications of a mean-field model with illustrative parameters, not evidence that real workers or institutions already exhibit the predicted thresholds, lock-in, or recovery dynamics. [[2026-sole-cognitive-virus]]
+
 For the wiki, cognitive debt is a bridge construct rather than a synonym for [[automation-complacency]], [[cognitive-surrender]], or [[ai-induced-skill-erosion]]. Complacency is reduced vigilance in the moment; surrender is answer ownership without scrutiny; skill erosion is durable capability loss. Cognitive debt names the accumulating liability between those episodes and later outcomes: repeated bypass, offloading, overload, and recovery failure can silently weaken the human side of the system before anyone sees a performance collapse.
 
 ## Connections
@@ -28,9 +32,10 @@ For the wiki, cognitive debt is a bridge construct rather than a synonym for [[a
 - Relates to [[critical-thinking]] because verification and stewardship preserve epistemic contact with the work; when AI bypasses those operations, current output quality can hide future judgment loss.
 - Relates to [[ai-supported-knowledge-synthesis]] because AI synthesis tools can help organize evidence while also weakening direct engagement with sources, uncertainty, and alternative interpretations.
 - Relates to [[inclusive-hr-systems]] because cognitive-debt measurement and intervention have to account for neurodivergent pacing, sensory load, recovery needs, and design expertise without converting subgroup signals into deficit labels or surveillance.
+- Relates to [[cognitive-sustainability]] because preventing population-level offloading lock-in depends on sustaining unaided practice and verification, while recovery may require stronger redesign once those routes have deteriorated.
 
 ## Contradictions & open questions
-- The empirical base is still early. [[2025-kosmyna-brain-chatgpt-cognitive-debt]] is suggestive but educational and preprint-based; [[2026-ruttenberg-cognitive-debt-ai-research]], [[2026-ruttenberg-cognitive-debt-cumulative-cost]], and [[2026-ruttenberg-neurodivergent-expertise-ai-work]] are conceptual and agenda-setting rather than direct workplace tests. The newer proposed threshold is a measurement hypothesis, not a diagnostic cutoff.
+- The empirical base is still early. [[2025-kosmyna-brain-chatgpt-cognitive-debt]] is suggestive but educational and preprint-based; [[2026-ruttenberg-cognitive-debt-ai-research]], [[2026-ruttenberg-cognitive-debt-cumulative-cost]], [[2026-ruttenberg-neurodivergent-expertise-ai-work]], and [[2026-sole-cognitive-virus]] are conceptual, agenda-setting, or theoretical rather than direct workplace tests. The newer proposed threshold is a measurement hypothesis, and the newer lock-in and hysteresis dynamics are model predictions, not diagnostic cutoffs or observed population effects.
 - Productive offloading and harmful debt can look identical in short-run productivity metrics. The measurement problem is how to observe transfer, recall, comprehension, recovery, and verification quality without forcing workers through wasteful friction.
 - Cognitive debt is likely task-, person-, and design-contingent. The same AI assistance may protect capacity when it removes extraneous burden, but create debt when it displaces the practice, uncertainty tolerance, or source contact needed for later judgment.
 - Neurodivergent early-warning signals are ethically delicate: they may reveal design failures sooner, but using those signals responsibly requires participation, accommodation, privacy, and non-punitive governance rather than monitoring workers for fragility.
